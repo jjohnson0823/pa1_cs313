@@ -1,0 +1,6 @@
+File size, time
+1M, 3.31
+10M, 3.36
+100M, 27.2
+
+The large 100 mb file took 27.2 seconds. The main bottleneck is that we are transferring in only 256 bytes per iteration.
